@@ -17,25 +17,6 @@
 
 ---
 
-<p align="center">
-  <a href="https://obliviondh.com"><img src="https://raw.githubusercontent.com/ivanbg2004/oblivion-tor-proxy/main/.github/banner.png" alt="Oblivion Tor Proxy — by Oblivion" width="100%"></a>
-</p>
-
-<h1 align="center">Oblivion Tor Proxy</h1>
-
-<p align="center">
-  ![by-Oblivion](https://img.shields.io/badge/by--Oblivion-FFCC00?style=flat-square)
-  ![Cybersecurity-·-Cloud-·-AI](https://img.shields.io/badge/Cybersecurity--%C2%B7--Cloud--%C2%B7--AI-0A0A0A?style=flat-square)
-  
-  <a href="https://discord.gg/f4mZBU9xS8">![Discord-join](https://img.shields.io/badge/Discord--join-5865F2?style=flat-square)</a>
-</p>
-
-<p align="center"><b>Dockerized Tor proxy: route any app through Tor for anonymity with one command. SOCKS5 and HTTP out of the box. By Oblivion.</b></p>
-
-<p align="center">`tor` · `tor-proxy` · `docker` · `anonymity` · `privacy` · `socks5`</p>
-
----
-
 ## About Oblivion
 
 Built by [**Oblivion**](https://obliviondh.com) — cybersecurity, cloud and AI. This tool is part of the Oblivion open-source toolkit.
